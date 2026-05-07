@@ -1,0 +1,8 @@
+# 1. Ignore all CSV data files
+*.csv
+
+# 2. Ignore the default starter notebook
+StarterNotebook.ipynb
+
+# 3. Ignore the hidden git configuration folder (optional safety)
+.ipynb_checkpoints/
